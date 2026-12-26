@@ -1,6 +1,6 @@
 # Prediction-of-AI-power
 
-Original AI: 2027 by Daniel Kokotajlo in Bengali, translated by SADMAN ISHRAQ  :
+Original AI: 2027 by Daniel Kokotajlo in Bengali, translated by SADMAN ISHRAQ with AI assistance :
 
 ---
 
